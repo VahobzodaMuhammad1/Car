@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "0Eija/aOZws=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Muhammad\\Desktop\\autosalon\\Infrastructure\\Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Muhammad\\.nuget\\packages\\dapper\\2.1.100\\dapper.2.1.100.nupkg.sha512",
+    "C:\\Users\\Muhammad\\.nuget\\packages\\npgsql\\11.0.0\\npgsql.11.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
